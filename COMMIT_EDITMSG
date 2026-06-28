@@ -1,0 +1,10 @@
+Add video metadata analysis to verify video URLs
+
+Introduces a new module `videoMetadata.ts` to fetch and analyze metadata from video URLs, including platform trust scoring, video title, channel name, and thumbnail information.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 556aa992-4d05-4bf1-8a52-421bd998864a
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: f584a3f1-6562-4b21-ae97-bbfb1ad1192d
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/57a8f083-211a-431a-8cdc-fa852a927484/556aa992-4d05-4bf1-8a52-421bd998864a/97JjWu2
+Replit-Helium-Checkpoint-Created: true
